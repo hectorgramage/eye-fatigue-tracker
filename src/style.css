@@ -1,0 +1,37 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f4f8;
+  color: #202938;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+#app {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+h1 {
+  color: #244c80;
+}
+
+video {
+  display: block;
+  width: 100%;
+  margin: 25px 0;
+}
+
+button {
+  padding: 12px 20px;
+  background: #245b9c;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+canvas {
+  max-width: 100%;
+}
